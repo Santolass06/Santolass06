@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="456" viewBox="0 0 860 456" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="479" viewBox="0 0 860 479" role="img" aria-labelledby="t d">
 <title id="t">André Santos, terminal introduction</title>
 <desc id="d">An animated terminal. whoami: André Santos, Informatics and Computing Engineering at FEUP, Porto. pombo send hello.txt you: safety number confirmed, end-to-end encrypted, 100 percent, verified with BLAKE3. ls projects: pombo-correio, Rust file sharing; caramulo-em-chamas, TypeScript NISAR radar story for NASA Space Apps 2026; sensei-shelf, Python computer vision, 4th of 15 at JunctionX. cat now.txt: coordinating the Events department at ACM FEUP; doing local politics in Matosinhos, elected to my parish assembly; shipping pombo-correio v0.1.</desc>
 <style>
@@ -7,11 +7,11 @@
   @keyframes show{from{opacity:0}to{opacity:0}}
   .bar{transform-box:fill-box;transform-origin:left center;animation:fill 1.6s 2.2s ease-out backwards}
   @keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-  .cur{animation:show .01s 7.4s backwards,blink 1s 7.4s steps(1) infinite}
+  .cur{animation:show .01s 7.7s backwards,blink 1s 7.7s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
   @media (prefers-reduced-motion:reduce){.ln,.bar,.cur{animation:none}}
 </style>
-<rect x="0.5" y="0.5" width="859" height="455" rx="10" fill="#010409" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="859" height="478" rx="10" fill="#010409" stroke="#30363d"/>
 <path d="M10.5 0.5h839a10 10 0 0 1 10 10v25.5h-859v-25.5a10 10 0 0 1 10-10z" fill="#161b22"/>
 <line x1="0.5" y1="36" x2="859.5" y2="36" stroke="#30363d"/>
 <circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
@@ -25,15 +25,16 @@
   <text class="ln" x="24" y="238" style="animation-delay:4.7s"><tspan fill="#79c0ff">pombo-correio/</tspan><tspan x="254" fill="#9198a1">Rust · byte-for-byte file sharing, no third parties</tspan></text>
   <text class="ln" x="24" y="261" style="animation-delay:5.0s"><tspan fill="#79c0ff">caramulo-em-chamas/</tspan><tspan x="254" fill="#9198a1">TypeScript · NISAR radar story, NASA Space Apps 2026</tspan></text>
   <text class="ln" x="24" y="284" style="animation-delay:5.3s"><tspan fill="#79c0ff">sensei-shelf/</tspan><tspan x="254" fill="#9198a1">Python · computer vision, <tspan fill="#f0883e">4th / 15</tspan> at JunctionX</tspan></text>
-  <text class="ln" x="24" y="319" style="animation-delay:5.9s"><tspan fill="#3fb950">❯</tspan> cat now.txt</text>
-  <text class="ln" x="24" y="342" style="animation-delay:6.3s">→ coordinating the Events department at ACM FEUP</text>
-  <text class="ln" x="24" y="365" style="animation-delay:6.6s">→ doing local politics in Matosinhos, elected to my parish assembly</text>
-  <text class="ln" x="24" y="388" style="animation-delay:6.8999999999999995s">→ shipping pombo-correio v0.1</text>
-  <text class="ln" x="24" y="423" style="animation-delay:7.4s"><tspan fill="#3fb950">❯</tspan> </text>
+  <text class="ln" x="24" y="307" style="animation-delay:5.6s"><tspan fill="#79c0ff">RustCrypto/KEMs/</tspan><tspan x="254" fill="#9198a1">Rust · <tspan fill="#f0883e">contributor</tspan>, post-quantum key encapsulation</tspan></text>
+  <text class="ln" x="24" y="342" style="animation-delay:6.2s"><tspan fill="#3fb950">❯</tspan> cat now.txt</text>
+  <text class="ln" x="24" y="365" style="animation-delay:6.6s">→ coordinating the Events department at ACM FEUP</text>
+  <text class="ln" x="24" y="388" style="animation-delay:6.9s">→ doing local politics in Matosinhos, elected to my parish assembly</text>
+  <text class="ln" x="24" y="411" style="animation-delay:7.2s">→ shipping pombo-correio v0.1</text>
+  <text class="ln" x="24" y="446" style="animation-delay:7.7s"><tspan fill="#3fb950">❯</tspan> </text>
   <g class="ln" style="animation-delay:2.1s">
     <rect x="114" y="171" width="360" height="10" rx="5" fill="#21262d"/>
     <rect class="bar" x="114" y="171" width="360" height="10" rx="5" fill="#f0883e"/>
   </g>
   <text class="ln" x="490" y="180" style="animation-delay:3.8s;fill:#3fb950">100% · verified BLAKE3 ✓</text>
-  <rect class="cur" x="42" y="410" width="9" height="17" fill="#e6edf3"/>
+  <rect class="cur" x="42" y="433" width="9" height="17" fill="#e6edf3"/>
 </svg>
