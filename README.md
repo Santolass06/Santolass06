@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="André Santos: Informatics and Computing Engineering student at FEUP, Porto. Projects: pombo-correio (Rust), Caramulo em chamas (TypeScript, NASA Space Apps 2026), sensei-shelf (Python, 4th of 15 at JunctionX).">
+  <img src="./assets/terminal.svg" width="100%" alt="André Santos: Informatics and Computing Engineering student at FEUP, Porto. Projects: pombo-correio (Rust), Caramulo em chamas (TypeScript, NASA Space Apps 2026), sensei-shelf (Python, 4th of 15 at JunctionX), and a contribution to RustCrypto/KEMs (Rust).">
 </p>
 
 <p align="center">
